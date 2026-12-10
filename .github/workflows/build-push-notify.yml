@@ -133,3 +133,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MATTERMOST_WEBHOOK_URL: ${{ secrets.COMMON_MATTERMOST_WEBHOOK_URL }}
           FAIL_ON_SEVERITIES: '' # report-only
+          TRIVYIGNORES: '' # image scans skip checkout, so the action's default .trivyignore is never present
